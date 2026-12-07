@@ -1,22 +1,22 @@
 {
   "city": {
-    "note": "Заполните исходными числами и результатами расчёта.",
-    "tripsPerDay": 0,
-    "tripStateReadsPerTrip": 0,
-    "historyViewsPerDay": 0,
-    "tripPeakFactor": 0,
-    "historyPeakFactor": 0
+    "note": "Исходные числа города. 180 чтений состояния на поездку — это 15 мин × 60 / 5 с. Пик создания и чтения состояния задаёт tripPeakFactor 4, пик истории — historyPeakFactor 2. Средние и пиковые частоты посчитаны в design.md.",
+    "tripsPerDay": 200000,
+    "tripStateReadsPerTrip": 180,
+    "historyViewsPerDay": 60000,
+    "tripPeakFactor": 4,
+    "historyPeakFactor": 2
   },
   "stand": {
-    "note": "Объясните границу локального опыта в design.md.",
-    "orderRate": 0,
-    "readRate": 0,
-    "historyRate": 0,
+    "note": "Локальный опыт проверяет причинную связь на ограниченной машине. Три частоты держат создание, чтение состояния и историю вместе, чтобы на этой машине был виден сдвиг p95 истории. Разбор — в design.md.",
+    "orderRate": 5,
+    "readRate": 20,
+    "historyRate": 5,
     "duration": "30s",
     "warmup": "10s"
   },
   "targets": {
-    "historyP95Ms": 0,
-    "errorRate": 0
+    "historyP95Ms": 50,
+    "errorRate": 0.001
   }
 }
