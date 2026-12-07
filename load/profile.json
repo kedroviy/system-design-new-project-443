@@ -17,6 +17,6 @@
   },
   "targets": {
     "historyP95Ms": 50,
-    "errorRate": 0,01
+    "errorRate": 0.001
   }
 }
